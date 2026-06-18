@@ -1,0 +1,5 @@
+# Allow images to be served but never execute scripts here
+<FilesMatch "\.(php|phtml|php3|php4|php5|pl|py|cgi|sh)$">
+    Require all denied
+</FilesMatch>
+php_flag engine off
